@@ -6,3 +6,5 @@ function greet(name) {
 }
 
 console.log(greet("Git 사용자"));
+
+console.log("추가한 로그인 기능");
